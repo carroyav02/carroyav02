@@ -1,5 +1,7 @@
-## Hi there 👋
-- 🔭 I’m currently working on ...
+## Hi there 👋  
+
+My name is Carlos and I am a physicist/mathematician/electronic engineer continuously working on new educational methodologies, such as interactive epubs, and interactive web-apps. During the last six years I have been using the commercial app [PubCoder](https://www.pubcoder.com) to build the epubs and web apps I have created so far. 
+- 🔭 I’m currently working on the CMAV Digital abacus, which I created a few years ago. I am working on deploying the app in different platforms: PubCoder, HRML-CSS-JS, and XCODE.
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
 <!--
