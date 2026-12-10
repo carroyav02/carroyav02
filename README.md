@@ -9,14 +9,14 @@ My name is Carlos (CMAV). I am a physicist/mathematician/electronic engineer con
     <img src="Assets/BasicPlaneFigures.png" height="100px">
     <img src="Assets/SimetriaPortada1.png" height="100px">
     <img src="Assets/3DGeometryCover1.png" height="100px">
-    <img src="Assets/CMAV-Dec-Dig-Abacus-Icon.png" height="100px">
-    <img src="Assets/CMAV-Bin-Dig-Abacus-Icon.png" height="100px">
+    [<img src="Assets/CMAV-Dec-Dig-Abacus-Icon.png" height="100px">](https://itisallmath.com/web-apps//CreaDecimales3Digitos/CreaDecimales3Digitos/index.html)
+    [<img src="Assets/CMAV-Bin-Dig-Abacus-Icon.png" height="100px">](https://itisallmath.com/web-apps//CreaBinarios3Digitos/CreaBinarios3Digitos/index.html)
     <img src="Assets/CMAV-Hex-Dig-Abacus-Icon.png" height="100px">
     <img src="Assets/CMAV-Dec-Addition-Icon.svg" height="100px">
     <img src="Assets/CMAV-Dec-Subtraction-Icon.svg" height="100px">
     <img src="Assets/SpectrumCover.jpg" height="100px">
-    <img src="Assets/Colombia-Geo-Portada.jpg" height="100px">
-    <img src="Assets/SouthAme-Geo-Cover.png" height="100px">
+    [<img src="Assets/Colombia-Geo-Portada.jpg" height="100px">](https://itisallmath.com/web-apps/ColombiaGeoBasica/co_capitales/index-standalone.html)
+    [<img src="Assets/SouthAme-Geo-Cover.png" height="100px">](https://itisallmath.com/web-apps/SouthAmeBasicGeoSample/SouthAmeBasicGeoSample/index-standalone.html)
     <img src="Assets/USA-Geo-Cover.png" height="100px">
     <img src="Assets/NorthAme-Geo-Cover.png" height="100px">
     <img src="Assets/Europe-Geo-Cover.jpeg" height="100px">
