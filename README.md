@@ -5,7 +5,7 @@ My name is Carlos (CMAV). I am a physicist/mathematician/electronic engineer con
 - 🌱 I’m currently working on the HTML-CSS-JS version of the [CMAV abacus](https://github.com/carroyav02/...
 - EPUBs- Web Apps I have created:  
 
-    [<img src="assets/TheZoo.png" height="100px">](https://itisallmath.org/web-apps/TheZooExample/index-standalone.html)
+    [<img src="Assets/TheZoo.png" height="100px">](https://itisallmath.org/web-apps/TheZooExample/index-standalone.html)
     <img src="Assets/BasicPlaneFigures.png" height="100px">
     <img src="Assets/SimetriaPortada1.png" height="100px">
     <img src="Assets/3DGeometryCover1.png" height="100px">
@@ -15,6 +15,8 @@ My name is Carlos (CMAV). I am a physicist/mathematician/electronic engineer con
     <img src="Assets/SpectrumCover.jpg" height="100px">
     <img src="Assets/Colombia-Geo-Portada.jpg" height="100px">
     <img src="Assets/SouthAme-Geo-Cover.png" height="100px">
+    <img src="Assets/CoVer1_Portada.jpg" height="100px">
+    <img src="Assets/SurAmericaPortada.svg" height="100px">
     <img src="Assets/USA-Geo-Cover.png" height="100px">
     <img src="Assets/NorthAme-Geo-Cover.png" height="100px">
     <img src="Assets/Europe-Geo-Cover.jpeg" height="100px">
