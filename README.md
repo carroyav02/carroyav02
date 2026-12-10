@@ -15,8 +15,6 @@ My name is Carlos (CMAV). I am a physicist/mathematician/electronic engineer con
     <img src="Assets/SpectrumCover.jpg" height="100px">
     <img src="Assets/Colombia-Geo-Portada.jpg" height="100px">
     <img src="Assets/SouthAme-Geo-Cover.png" height="100px">
-    <img src="Assets/CoVer1_Portada.jpg" height="100px">
-    <img src="Assets/SurAmericaPortada.svg" height="100px">
     <img src="Assets/USA-Geo-Cover.png" height="100px">
     <img src="Assets/NorthAme-Geo-Cover.png" height="100px">
     <img src="Assets/Europe-Geo-Cover.jpeg" height="100px">
