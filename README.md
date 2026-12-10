@@ -9,7 +9,9 @@ My name is Carlos (CMAV). I am a physicist/mathematician/electronic engineer con
     <img src="Assets/BasicPlaneFigures.png" height="100px">
     <img src="Assets/SimetriaPortada1.png" height="100px">
     <img src="Assets/3DGeometryCover1.png" height="100px">
-    <img src="Assets/CMAV-Dig-Abacus-Cover1.png" height="100px">
+    <img src="Assets/CMAV-Dec-Dig-Abacus-Icon.png" height="100px">
+    <img src="Assets/CMAV-Bin-Dig-Abacus-Icon.png" height="100px">
+    <img src="Assets/CMAV-Bin-Hex-Abacus-Icon.png" height="100px">
     <img src="Assets/CMAV-Dec-Addition-Icon.svg" height="100px">
     <img src="Assets/CMAV-Dec-Subtraction-Icon.svg" height="100px">
     <img src="Assets/SpectrumCover.jpg" height="100px">
