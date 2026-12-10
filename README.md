@@ -6,23 +6,23 @@ My name is Carlos (CMAV). I am a physicist/mathematician/electronic engineer con
 - EPUBs- Web Apps I have created:  
 
     [<img src="assets/TheZoo.png" height="100px">](https://itisallmath.org/web-apps/TheZooExample/index-standalone.html)
-    <img src="assets/BasicPlaneFigures.png" height="100px">
-    <img src="assets/SimetriaPortada1.png" height="100px">
-    <img src="assets/3DGeometryCover1.png" height="100px">
-    <img src="assets/CMAV-Dig-Abacus-Cover1.png" height="100px">
-    <img src="assets/CMAV-Dec-Addition-Icon.svg" height="100px">
-    <img src="assets/CMAV-Dec-Subtraction-Icon.svg" height="100px">
-    <img src="assets/SpectrumCover.jpg" height="100px">
-    <img src="assets/CoVer1_Portada.jpg" height="100px">
-    <img src="assets/SurAmericaPortada.svg" height="100px">
-    <img src="assets/USA-Geo-Cover.png" height="100px">
-    <img src="assets/NorthAme-Geo-Cover.png" height="100px">
-    <img src="assets/Europe-Geo-Cover.jpeg" height="100px">
-    <img src="assets/Caribe-Geo-Portada.png" height="100px">
-    <img src="assets/CentralAme-Geo-Portada.png" height="100px">
-    <img src="assets/Africa-Geo-Cover.png" height="100px">
-    <img src="assets/Asia-Geo-Cover.png" height="100px">
-    <img src="assets/Oceania-Geo-Cover.png" height="100px">
+    <img src="Assets/BasicPlaneFigures.png" height="100px">
+    <img src="Assets/SimetriaPortada1.png" height="100px">
+    <img src="Assets/3DGeometryCover1.png" height="100px">
+    <img src="Assets/CMAV-Dig-Abacus-Cover1.png" height="100px">
+    <img src="Assets/CMAV-Dec-Addition-Icon.svg" height="100px">
+    <img src="Assets/CMAV-Dec-Subtraction-Icon.svg" height="100px">
+    <img src="Assets/SpectrumCover.jpg" height="100px">
+    <img src="Assets/Colombia-Geo-Portada.jpg" height="100px">
+    <img src="Assets/SouthAme-Geo-Cover.png" height="100px">
+    <img src="Assets/USA-Geo-Cover.png" height="100px">
+    <img src="Assets/NorthAme-Geo-Cover.png" height="100px">
+    <img src="Assets/Europe-Geo-Cover.jpeg" height="100px">
+    <img src="Assets/Caribe-Geo-Portada.png" height="100px">
+    <img src="Assets/CentralAme-Geo-Portada.png" height="100px">
+    <img src="Assets/Africa-Geo-Cover.png" height="100px">
+    <img src="Assets/Asia-Geo-Cover.png" height="100px">
+    <img src="Assets/Oceania-Geo-Cover.png" height="100px">
 
 <!--
 **carroyav02/carroyav02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
