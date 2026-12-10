@@ -6,7 +6,7 @@ My name is Carlos (CMAV). I am a physicist/mathematician/electronic engineer con
 - EPUBs- Web Apps I have created:  
 
     [<img src="assets/TheZoo.png" height="100px">](https://itisallmath.org/web-apps/TheZooExample/index-standalone.html)
-    <img src="assets/BasicPlaneFigures.png" height="100px">
+    <img src="/assets/BasicPlaneFigures.png" height="100px">
     <img src="assets/SimetriaPortada1.png" height="100px">
     <img src="assets/3DGeometryCover1.png" height="100px">
     <img src="assets/CMAV-Dig-Abacus-Cover1.png" height="100px">
